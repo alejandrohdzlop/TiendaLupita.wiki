@@ -1,5 +1,6 @@
 # Descripción
 
-Tienda_Lupita es un sistema de gestión diseñado para optimizar la administración de productos y clientes de una papelería local. Este sistema facilita el manejo de inventarios, el seguimiento de clientes, y la visualización de métricas clave para mejorar la toma de decisiones del negocio.
+La aplicación **Tienda Lupita** es un sistema de gestión para una tienda y papelería que permite administrar productos y clientes. Esta aplicación es un software de escritorio basado en Java que no requiere un servidor web, ya que se ejecuta localmente desde un archivo JAR.
+
 
 **Objetivo principal:** Proveer una solución simple, efectiva y escalable para gestionar operaciones comerciales de manera digital.
