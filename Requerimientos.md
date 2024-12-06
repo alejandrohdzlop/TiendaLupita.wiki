@@ -1,16 +1,10 @@
 # Requerimientos
 
-## Servidores y Bases de Datos
-- Servidor de aplicaciones: GlassFish.
-- Servidor web: Apache Tomcat (opcional para pruebas).
+### Software Requerido:
+- **Java:** 8 o superior.
+- **Base de datos:** SQLite o H2 (configurable).
+- **Sistema operativo:** Windows, Linux o macOS.
 
-## Paquetes Adicionales
-- Jakarta Servlet 5.0
-- Jakarta JSP 3.0
-
-## Versión de Java
-- Java Development Kit (JDK) 17 o superior.
-
-## Sistema Operativo
-- Windows 10 o superior, macOS, o cualquier distribución Linux compatible con GlassFish.
+### Dependencias:
+- Las dependencias del proyecto se gestionan mediante **Maven**.
 
