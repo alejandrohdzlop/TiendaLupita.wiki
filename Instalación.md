@@ -1,10 +1,6 @@
 # Instalación
 
-## Ambiente de Desarrollo
-1. Instalar JDK 17 o superior.
-2. Descargar e instalar Apache NetBeans 17.
-3. Configurar GlassFish como servidor predeterminado.
-
-## Clonar el Repositorio
-```bash
-git clone https://github.com/<usuario>/Tienda_Lupita.git
+### 1. Clonar el Repositorio
+Para comenzar a trabajar con la aplicación, primero clona el repositorio en tu máquina local:
+```
+git clone https://github.com/alejandrohdzlop/TiendaLupita.git
