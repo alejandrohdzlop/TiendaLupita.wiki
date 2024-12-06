@@ -1,10 +1,8 @@
 # Uso
 
-## Para Usuarios Finales
-- Inicia sesión en la página principal.
-- Navega a la sección de "Productos" para gestionar inventarios.
-- Accede a "Clientes" para registrar y editar información de clientes.
+### Uso
+**Ejecutar la aplicación**
+Para ejecutar la aplicación, navega hasta la carpeta target/ donde se generó el archivo JAR y utiliza el siguiente comando:
 
-## Para Administradores
-- Configura el sistema ajustando los archivos de configuración.
-- Supervisa métricas y asegura que las cookies estén correctamente gestionadas.
+```
+java -jar TiendaLupita.jar
