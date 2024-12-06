@@ -1,7 +1,6 @@
 # Solución
 
-Nuestra solución es un sistema web llamado **Tienda_Lupita**, que incluye:
-1. **Gestión de Productos:** Registro, actualización y visualización de inventarios.
-2. **Gestión de Clientes:** Almacenamiento y edición de información de clientes.
-3. **Visualización de Métricas:** Resumen detallado de ingresos, gastos y ganancias.
-4. **Arquitectura Escalable:** Uso de cookies para manejo temporal de datos, facilitando futuras expansiones del sistema.
+La solución consiste en una aplicación en Java que permite realizar las siguientes funcionalidades:
+- **Gestión de productos:** Agregar, modificar y eliminar productos en el inventario.
+- **Gestión de clientes:** Agregar, modificar y eliminar clientes de la base de datos.
+- **Gestión de ventas:** Registra las ventas y mantiene un historial.
